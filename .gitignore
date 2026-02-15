@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test/debug artifacts
+*.pdf
+*.jpg
+*.png
+!docs/*.png
+
+#Project files
+projects/*
+
+# MCP / Playwright
+.mcp.json
+.playwright-mcp/
+
+# Claude
+.claude/
+
+# Docker
+Dockerfile
+.dockerignore
+deploy.sh
+nginx-cheatsheet.conf
+*.log
